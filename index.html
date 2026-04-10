@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pia Design — Interiors with a Green Soul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <div class="grain"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">
+      <img loading="eager"
+        src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/a5e46c68-2927-4ee0-b34a-25f9192d1e72/Untitled-1-01.png?format=300w"
+        alt="Pia Design" class="logo-img" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#sustainability">Sustainability</a></li>
+      <li><a href="#process">Process</a></li>
+    </ul>
+    <a href="#enquire" class="nav-cta">Begin a Project</a>
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mm-link">About</a></li>
+      <li><a href="#portfolio" class="mm-link">Portfolio</a></li>
+      <li><a href="#services" class="mm-link">Services</a></li>
+      <li><a href="#sustainability" class="mm-link">Sustainability</a></li>
+      <li><a href="#process" class="mm-link">Process</a></li>
+      <li><a href="#enquire" class="mm-link mm-cta">Begin a Project</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/203ff14f-e45d-4620-acff-20c2b2fc8c7b/12+LOW_MAIN_LIVING_LANDSCAPE.jpg"
+          alt="Living space" />
+      </div>
+      <div class="hero-slide">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/893d561d-0de2-4b41-a89c-57de9a001ef6/23+LOW+MAIN+BEDROOM+LANDSCAPE.jpg"
+          alt="Bedroom" />
+      </div>
+      <div class="hero-slide">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/b48c07db-e0c8-49cd-81fa-92e72fe279ec/10+LOW_DINING_LIVING_LANDSCAPE_.jpg"
+          alt="Dining" />
+      </div>
+      <div class="hero-slide">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/a372abb3-8b99-4558-9451-436d31b301d1/14+Kitchen.jpg"
+          alt="Kitchen" />
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Award-winning &middot; London &amp; beyond</p>
+      <h1 class="hero-headline reveal">
+        <em>Interiors</em><br />with a<br />green soul
+      </h1>
+      <p class="hero-sub reveal">Forever homes, not show homes.</p>
+      <div class="hero-actions reveal">
+        <a href="#enquire" class="btn-primary">Begin your project &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#portfolio" class="btn-ghost">View portfolio</a>
+      </div>
+    </div>
+
+    <!-- Rotating badge -->
+    <div class="badge-wrap" id="badge">
+      <svg class="badge-svg" viewBox="0 0 180 180">
+        <defs>
+          <path id="cp" d="M90,90 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0" />
+        </defs>
+        <text>
+          <textPath href="#cp" startOffset="0%">House &amp; Garden Top 1000 &middot; 8&times; Houzz Award &middot; BIID
+            Registered &middot;&nbsp;</textPath>
+        </text>
+      </svg>
+      <div class="badge-centre">
+        <span>Est.</span>
+        <strong>2018</strong>
+      </div>
+    </div>
+
+    <!-- Slide dots -->
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" data-slide="0"></button>
+      <button class="hero-dot" data-slide="1"></button>
+      <button class="hero-dot" data-slide="2"></button>
+      <button class="hero-dot" data-slide="3"></button>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS STRIP -->
+  <section class="creds">
+    <div class="creds-inner">
+      <div class="cred-item">
+        <i class="fa-solid fa-trophy cred-icon"></i>
+        <div>
+          <span class="cred-num">8&times;</span>
+          <span class="cred-label">Houzz Award Winner</span>
+        </div>
+      </div>
+      <div class="cred-div"></div>
+      <div class="cred-item">
+        <i class="fa-solid fa-newspaper cred-icon"></i>
+        <div>
+          <span class="cred-num">H&amp;G</span>
+          <span class="cred-label">Top 1,000 UK Designers</span>
+        </div>
+      </div>
+      <div class="cred-div"></div>
+      <div class="cred-item">
+        <i class="fa-solid fa-certificate cred-icon"></i>
+        <div>
+          <span class="cred-num">BIID</span>
+          <span class="cred-label">Registered Interior Designer</span>
+        </div>
+      </div>
+      <div class="cred-div"></div>
+      <div class="cred-item">
+        <i class="fa-solid fa-leaf cred-icon"></i>
+        <div>
+          <span class="cred-num">SBID</span>
+          <span class="cred-label">Accredited Studio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="philosophy" id="about">
+    <div class="phil-grid">
+      <div class="phil-text reveal-left">
+        <span class="section-tag">Philosophy</span>
+        <h2 class="phil-heading">
+          We design for<br /><em>the life you live,</em><br />not the one you photograph.
+        </h2>
+        <p class="phil-body">
+          Every project begins with listening. We translate your character, your lifestyle,
+          and the textures of how you actually live into spaces that feel natural, uplifting,
+          and unmistakably yours.
+        </p>
+        <p class="phil-body">
+          A love of nature sits at the heart of everything we do — we reuse, repurpose and
+          refurbish before replacing. Longevity is the truest form of sustainability, and
+          the most beautiful spaces are those that improve with age.
+        </p>
+        <a href="#about" class="link-arrow">Meet Pia Pelkonen &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="phil-images reveal-right">
+        <div class="phil-img-main">
+          <img loading="lazy"
+            src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/893d561d-0de2-4b41-a89c-57de9a001ef6/23+LOW+MAIN+BEDROOM+LANDSCAPE.jpg"
+            alt="Bedroom design" />
+        </div>
+        <div class="phil-img-accent">
+          <img loading="lazy"
+            src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/655e18b3-2cae-4ae1-984e-85af8687f2fb/8+Reception.jpg"
+            alt="Reception room" />
+          <div class="accent-quote">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>Forever homes,<br />not show homes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="portfolio-header reveal">
+      <div>
+        <span class="section-tag">Selected work</span>
+        <h2 class="section-heading">Recent projects</h2>
+      </div>
+      <a href="#portfolio" class="link-arrow">View all &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="port-item port-large reveal-up">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/203ff14f-e45d-4620-acff-20c2b2fc8c7b/12+LOW_MAIN_LIVING_LANDSCAPE.jpg"
+          alt="Chiswick" />
+        <div class="port-overlay">
+          <span class="port-location"><i class="fa-solid fa-location-dot"></i> Chiswick, London</span>
+          <h3>Contemporary Living</h3>
+          <p>Full home renovation &middot; 31 rooms</p>
+        </div>
+      </div>
+      <div class="port-item reveal-up" style="--delay:0.1s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/a372abb3-8b99-4558-9451-436d31b301d1/14+Kitchen.jpg"
+          alt="Kitchen" />
+        <div class="port-overlay">
+          <span class="port-location"><i class="fa-solid fa-location-dot"></i> St Albans, Hertfordshire</span>
+          <h3>Bespoke Kitchen</h3>
+          <p>Kitchen &amp; dining design</p>
+        </div>
+      </div>
+      <div class="port-item reveal-up" style="--delay:0.2s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/e7886b67-2012-405a-9397-d61690aa1a71/16+LOW_KITCHEN_MAIN_PANTRY_OPEN.jpg"
+          alt="Pantry" />
+        <div class="port-overlay">
+          <span class="port-location"><i class="fa-solid fa-location-dot"></i> Tangley, Hampshire</span>
+          <h3>Kitchen &amp; Pantry</h3>
+          <p>Bespoke joinery &amp; design</p>
+        </div>
+      </div>
+      <div class="port-item reveal-up" style="--delay:0.05s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/41562d26-f59f-4a19-9ea0-8252af78a881/18+LOW_NEW_MAIN_LIVING_1.jpg"
+          alt="Living" />
+        <div class="port-overlay">
+          <span class="port-location"><i class="fa-solid fa-location-dot"></i> Poplar, London</span>
+          <h3>Urban Living Room</h3>
+          <p>Interior design &amp; styling</p>
+        </div>
+      </div>
+      <div class="port-item reveal-up" style="--delay:0.15s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/487429b2-8e40-4bf8-881f-dd03184bad55/32+LOW_MAIN_BED_LANDSCAPE.jpg"
+          alt="Bedroom" />
+        <div class="port-overlay">
+          <span class="port-location"><i class="fa-solid fa-location-dot"></i> London, Greater London</span>
+          <h3>Master Bedroom</h3>
+          <p>Bedroom &amp; wardrobe design</p>
+        </div>
+      </div>
+      <div class="port-item reveal-up" style="--delay:0.25s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/711bcea1-7a9f-471a-954f-507cd0dab1ca/14+LOW+OFFICE.jpg"
+          alt="Home office" />
+        <div class="port-overlay">
+          <span class="port-location"><i class="fa-solid fa-location-dot"></i> Gerrards Cross</span>
+          <h3>Home Office</h3>
+          <p>Bespoke joinery &amp; workspace</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-header reveal">
+      <span class="section-tag light">What we offer</span>
+      <h2 class="section-heading light">More than furniture,<br /><em>fixtures &amp; fittings</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal-up">
+        <div class="service-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+        <h3>Spatial &amp; Layout Planning</h3>
+        <p>We reconfigure how your space flows — optimising every square metre for the way you actually live.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.08s">
+        <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+        <h3>Turnkey Project Management</h3>
+        <p>From brief to handover. We coordinate every contractor, supplier and delivery so you don't have to.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.16s">
+        <div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        <h3>Lighting Design</h3>
+        <p>Layered lighting schemes that shift mood from morning to evening — designed before a wire is laid.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.24s">
+        <div class="service-icon"><i class="fa-solid fa-laptop"></i></div>
+        <h3>Remote Design</h3>
+        <p>Full design service delivered remotely — concept boards, 3D visuals and detailed specifications.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.08s">
+        <div class="service-icon"><i class="fa-solid fa-bath"></i></div>
+        <h3>Bathroom Design</h3>
+        <p>Spa-inspired bathrooms combining natural materials, considered storage and lasting elegance.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.16s">
+        <div class="service-icon"><i class="fa-solid fa-utensils"></i></div>
+        <h3>Kitchen Design</h3>
+        <p>Bespoke kitchens built around how you cook, gather and entertain — functional beauty throughout.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.24s">
+        <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3>Bespoke Joinery</h3>
+        <p>Fitted furniture, wardrobes, bookcases and media units designed and made to exact specification.</p>
+      </div>
+      <div class="service-card reveal-up" style="--delay:0.32s">
+        <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+        <h3>FF&amp;E Sourcing &amp; Styling</h3>
+        <p>We source furniture, finishes and accessories with trade access — curated to your project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUSTAINABILITY -->
+  <section class="sustainability" id="sustainability">
+    <div class="sustain-media">
+      <img loading="lazy"
+        src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/d8849951-5c55-44bc-aec0-63e96f5c4629/CBP-198.jpg"
+        alt="Sustainable interior" />
+      <div class="sustain-overlay"></div>
+    </div>
+    <div class="sustain-content reveal-left">
+      <span class="section-tag light">Our commitment</span>
+      <h2 class="sustain-heading">Designed for<br /><em>the long game</em></h2>
+      <p class="sustain-body">
+        Everything we do has the future of our planet at its heart. We champion more
+        sustainable ways to remodel — reusing, repurposing and refurbishing before
+        replacing. Longevity is the best form of sustainability.
+      </p>
+      <ul class="sustain-list">
+        <li><i class="fa-solid fa-circle-check"></i> Natural materials prioritised in every scheme</li>
+        <li><i class="fa-solid fa-circle-check"></i> Reuse &amp; repurpose before replace</li>
+        <li><i class="fa-solid fa-circle-check"></i> Trusted suppliers who share our values</li>
+        <li><i class="fa-solid fa-circle-check"></i> Member of BIID Sustainability Committee</li>
+      </ul>
+      <a href="#sustainability" class="btn-outline">Our sustainability ethos &nbsp;<i
+          class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="process-header reveal">
+      <span class="section-tag">How we work</span>
+      <h2 class="section-heading">A considered<br /><em>process, always</em></h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal-up">
+        <div class="step-num">01</div>
+        <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+        <h3>The Brief</h3>
+        <p>An introductory call to review your plans, understand your priorities and form the basis of a written brief
+          and bespoke quotation.</p>
+      </div>
+      <div class="process-line"></div>
+      <div class="process-step reveal-up" style="--delay:0.1s">
+        <div class="step-num">02</div>
+        <div class="step-icon"><i class="fa-solid fa-palette"></i></div>
+        <h3>Concept Design</h3>
+        <p>Concept boards and early layout exploration define the visual character of your interior before any decisions
+          are locked in.</p>
+      </div>
+      <div class="process-line"></div>
+      <div class="process-step reveal-up" style="--delay:0.2s">
+        <div class="step-num">03</div>
+        <div class="step-icon"><i class="fa-solid fa-cube"></i></div>
+        <h3>Design Development</h3>
+        <p>Electrical plans, joinery elevations and photorealistic 3D visuals — so you see how your space will feel
+          before anything is ordered.</p>
+      </div>
+      <div class="process-line"></div>
+      <div class="process-step reveal-up" style="--delay:0.3s">
+        <div class="step-num">04</div>
+        <div class="step-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+        <h3>Specification</h3>
+        <p>Every material, finish and fitting documented in a detailed schedule — accurately costed against your agreed
+          budget.</p>
+      </div>
+      <div class="process-line"></div>
+      <div class="process-step reveal-up" style="--delay:0.4s">
+        <div class="step-num">05</div>
+        <div class="step-icon"><i class="fa-solid fa-hammer"></i></div>
+        <h3>Implementation</h3>
+        <p>Procurement, contractor coordination, snagging and final installation — we see your project through to the
+          last detail.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial">
+    <div class="test-inner reveal">
+      <i class="fa-solid fa-quote-left test-icon"></i>
+      <blockquote>
+        "I cannot recommend Pia highly enough. Pia took my ideas and made them even better,
+        and had all sorts of suggestions for details I would never have thought of, which made
+        all the difference to the end result. She totally got what I wanted and always managed
+        to find just the right piece, the right colour or the right style."
+      </blockquote>
+      <cite>— Alex, Homeowner</cite>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="instagram">
+    <div class="insta-header reveal">
+      <span class="section-tag">Follow the studio</span>
+      <a href="https://www.instagram.com/piainteriordesign/" target="_blank" class="insta-handle">
+        <i class="fa-brands fa-instagram"></i> @piainteriordesign
+      </a>
+    </div>
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/piainteriordesign/" target="_blank" class="insta-item reveal-up">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/1775753457154-TYGP4LHTLE1RTFAF1689/image-asset.jpeg"
+          alt="Instagram" />
+        <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+      </a>
+      <a href="https://www.instagram.com/piainteriordesign/" target="_blank" class="insta-item reveal-up"
+        style="--delay:0.08s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/1775136421129-A4WXZRRABKU3PI2MXBHB/image-asset.jpeg"
+          alt="Instagram" />
+        <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+      </a>
+      <a href="https://www.instagram.com/piainteriordesign/" target="_blank" class="insta-item reveal-up"
+        style="--delay:0.16s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/1774551923128-BSFKTTG2FH0EQI54HS2M/image-asset.jpeg"
+          alt="Instagram" />
+        <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+      </a>
+      <a href="https://www.instagram.com/piainteriordesign/" target="_blank" class="insta-item reveal-up"
+        style="--delay:0.24s">
+        <img loading="lazy"
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/1773925848334-VQBKMFQLZTIPR39URAIG/image-asset.jpeg"
+          alt="Instagram" />
+        <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ENQUIRE -->
+  <section class="enquire" id="enquire">
+    <div class="enquire-grid">
+      <div class="enquire-text reveal-left">
+        <span class="section-tag light">Start a conversation</span>
+        <h2 class="enquire-heading">Your project<br /><em>begins here</em></h2>
+        <p class="enquire-body">
+          Every project starts with a short introductory call. Tell us about your space,
+          your timeline and your ambitions — we'll take it from there.
+        </p>
+        <div class="enquire-details">
+          <div class="enquire-detail">
+            <i class="fa-solid fa-phone"></i>
+            <span>0333 335 5053</span>
+          </div>
+          <div class="enquire-detail">
+            <i class="fa-solid fa-envelope"></i>
+            <span>hello@piadesign.co.uk</span>
+          </div>
+          <div class="enquire-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Buckinghamshire Studio &middot; by appointment</span>
+          </div>
+          <div class="enquire-detail">
+            <i class="fa-solid fa-clock"></i>
+            <span>Monday – Friday &middot; 10am – 6pm</span>
+          </div>
+        </div>
+      </div>
+      <div class="enquire-form reveal-right">
+        <form class="form" id="enquiryForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First name</label>
+              <input type="text" id="fname" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last name</label>
+              <input type="text" id="lname" placeholder="Your last name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="hello@yourname.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" placeholder="+44 ..." />
+          </div>
+          <div class="form-group">
+            <label for="service">Type of project</label>
+            <select id="service">
+              <option value="" disabled selected>Select a service</option>
+              <option>Full home renovation</option>
+              <option>Single room design</option>
+              <option>Kitchen design</option>
+              <option>Bathroom design</option>
+              <option>Remote design consultation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your project</label>
+            <textarea id="message" rows="4" placeholder="Location, scope, timeline, budget…"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            Send enquiry &nbsp;<i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img
+          src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/a5e46c68-2927-4ee0-b34a-25f9192d1e72/Untitled-1-01.png?format=300w"
+          alt="Pia Design" class="footer-logo" />
+        <p class="footer-tagline">Luxury, sustainability-led interior design<br />across the UK and internationally.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/piainteriordesign/" target="_blank" aria-label="Instagram"><i
+              class="fa-brands fa-instagram"></i></a>
+          <a href="https://uk.linkedin.com/in/pia-pelkonen-81675352" target="_blank" aria-label="LinkedIn"><i
+              class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://piadesign.tumblr.com/" target="_blank" aria-label="Pinterest"><i
+              class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#about">About Pia</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#sustainability">Sustainability</a></li>
+            <li><a href="#process">Our Process</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:03333355053">0333 335 5053</a></li>
+            <li><a href="mailto:hello@piadesign.co.uk">hello@piadesign.co.uk</a></li>
+            <li><span>Iver, Buckinghamshire</span></li>
+            <li><span>Mon–Fri 10am–6pm</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-accreditations">
+      <img loading="lazy"
+        src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/1637582346527-2R4UI6CD96IMPFK3Z2X7/BIID_RegID_Logo_White.png"
+        alt="BIID" />
+      <img loading="lazy"
+        src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/1761211920579-GYB6KBHGYFPUVLIJ5080/thelist.png"
+        alt="House & Garden The List" />
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Pia Design Ltd &middot; Registered in England &amp; Wales &middot; No. 11619279</p>
+      <p class="footer-credit">Redesign concept by <strong>The Webstr</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
