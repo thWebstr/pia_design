@@ -56,9 +56,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenu = document.getElementById('mobileMenu');
 
   burger.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('open');
     burger.classList.toggle('active');
     mobileMenu.classList.toggle('open');
     document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    // sync ARIA
+    burger.setAttribute('aria-expanded', String(isOpen));
+    mobileMenu.setAttribute('aria-hidden', String(!isOpen));
   });
 
   document.querySelectorAll('.mm-link').forEach(link => {
@@ -66,6 +70,9 @@ document.addEventListener('DOMContentLoaded', () => {
       burger.classList.remove('active');
       mobileMenu.classList.remove('open');
       document.body.style.overflow = '';
+      // sync ARIA
+      burger.setAttribute('aria-expanded', 'false');
+      mobileMenu.setAttribute('aria-hidden', 'true');
     });
   });
 
@@ -94,10 +101,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   dots.forEach(dot => {
     dot.addEventListener('click', () => {
+      // update aria pressed state
+      dots.forEach(d => d.setAttribute('aria-pressed', 'false'));
+      dot.setAttribute('aria-pressed', 'true');
       goTo(parseInt(dot.dataset.slide));
       resetSlideshow();
     });
   });
+
+  // ensure initial aria state for dots
+  dots.forEach((dot, i) => dot.setAttribute('aria-pressed', String(i === current)));
 
   startSlideshow();
 
@@ -118,7 +131,14 @@ document.addEventListener('DOMContentLoaded', () => {
   // ── Smooth anchor scrolling with nav offset ──
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', e => {
-      const target = document.querySelector(anchor.getAttribute('href'));
+      const hash = anchor.getAttribute('href');
+      if (!hash || hash === '#') return; // ignore empty hashes
+      let target;
+      try {
+        target = document.querySelector(hash);
+      } catch (err) {
+        return;
+      }
       if (!target) return;
       e.preventDefault();
       const navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 80;

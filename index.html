@@ -20,7 +20,7 @@
 
   <!-- NAV -->
   <nav class="nav" id="nav">
-    <a href="#" class="nav-logo">
+    <a href="#hero" class="nav-logo">
       <img loading="eager"
         src="https://images.squarespace-cdn.com/content/v1/6092ccfbe2bdd703a92fbfbe/a5e46c68-2927-4ee0-b34a-25f9192d1e72/Untitled-1-01.png?format=300w"
         alt="Pia Design" class="logo-img" />
@@ -33,13 +33,13 @@
       <li><a href="#process">Process</a></li>
     </ul>
     <a href="#enquire" class="nav-cta">Begin a Project</a>
-    <button class="burger" id="burger" aria-label="Toggle menu">
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span>
     </button>
   </nav>
 
   <!-- Mobile menu -->
-  <div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile menu" aria-hidden="true">
     <ul>
       <li><a href="#about" class="mm-link">About</a></li>
       <li><a href="#portfolio" class="mm-link">Portfolio</a></li>
@@ -107,10 +107,10 @@
 
     <!-- Slide dots -->
     <div class="hero-dots" id="heroDots">
-      <button class="hero-dot active" data-slide="0"></button>
-      <button class="hero-dot" data-slide="1"></button>
-      <button class="hero-dot" data-slide="2"></button>
-      <button class="hero-dot" data-slide="3"></button>
+      <button class="hero-dot active" data-slide="0" aria-label="Go to slide 1" aria-pressed="true"></button>
+      <button class="hero-dot" data-slide="1" aria-label="Go to slide 2" aria-pressed="false"></button>
+      <button class="hero-dot" data-slide="2" aria-label="Go to slide 3" aria-pressed="false"></button>
+      <button class="hero-dot" data-slide="3" aria-label="Go to slide 4" aria-pressed="false"></button>
     </div>
 
     <div class="scroll-hint">
