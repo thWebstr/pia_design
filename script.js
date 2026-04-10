@@ -9,6 +9,10 @@ document.addEventListener('DOMContentLoaded', () => {
   let lastScrollY = window.scrollY;
   let ticking = false;
 
+  // Tunable values
+  const HIDE_OFFSET = 120; // only start hiding after this scroll distance
+  const DELTA_THRESHOLD = 8; // minimal delta (px) to consider a direction change
+
   function updateNavOnScroll() {
     const currentY = window.scrollY;
 
@@ -23,10 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    // small delta threshold to avoid jitter
     const delta = currentY - lastScrollY;
-    if (Math.abs(delta) > 10) {
-      if (currentY > lastScrollY && currentY > 100) {
+    if (Math.abs(delta) > DELTA_THRESHOLD) {
+      if (currentY > lastScrollY && currentY > HIDE_OFFSET) {
         // scrolling down -> hide nav
         nav.classList.add('nav-hidden');
       } else if (currentY < lastScrollY) {

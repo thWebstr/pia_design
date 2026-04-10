@@ -24,6 +24,7 @@
   --text-muted: rgba(240, 235, 224, 0.5);
   --nav-h: 80px;
   --transition: 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  --nav-hide-transition: 0.32s;
 }
 
 /* ── Reset & Base ── */
@@ -54,24 +55,6 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-/* Skip link */
-.skip-link {
-  position: absolute;
-  left: 12px;
-  top: 12px;
-  background: var(--bone);
-  color: var(--espresso);
-  padding: 8px 12px;
-  border-radius: 6px;
-  z-index: 1200;
-  transform: translateY(-120%);
-  transition: transform 0.18s ease;
-}
-
-.skip-link:focus {
-  transform: translateY(0);
 }
 
 a {
@@ -282,7 +265,7 @@ label {
   align-items: center;
   justify-content: space-between;
   padding: 0 48px;
-  transition: transform 0.32s ease, background 0.5s, backdrop-filter 0.5s;
+  transition: transform var(--nav-hide-transition, 0.32s) ease, background 0.5s, backdrop-filter 0.5s;
   will-change: transform;
 }
 
